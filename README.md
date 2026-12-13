@@ -7,6 +7,8 @@ I also bring professional experience in communication and visual design, which h
 
 ### Latest projects
 - VISI Monitoring system (only available in GitLab) (work in progress)
+  - Finished stage: hardware selection, circuit building.
+  - Current stage: firmware programming
 - [FreeRTOS Greenhouse Controller](https://github.com/veeveevu/Greenhouse-CO2-Controller)
 - [Garage Door](https://github.com/anh-tq-huynh/Garage_door)
 - [Pill Dispenser](https://github.com/anh-tq-huynh/Pill-Dispenser)
