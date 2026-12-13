@@ -1,7 +1,9 @@
 ## Hi there 👋
-Professionalism - Trustworthiness - Growth Orientation, they are the key values that I would do my best to uphold and polish to grow in my IT career.
+I am a third-year IoT & Embedded Systems student at Metropolia University of Applied Sciences, interested in embedded software development, C/C++, RTOS and Embedded Linux.
 
-My name is Anh. I am currently a second-year Information Technology student at Metropolia University of Applied Sciences (UAS) who is diligently striving to learn and develop my career in the IT field. With over three years of experience working in communication as a Marketing Technician, I have acquired substantial experience in communication and possess a deeper understanding of how to articulate technical terminology in a manner comprehensible to all individuals.
+I enjoy working close to the hardware, developing firmware and integrating software with different hardware components. Through my studies and projects, I have gained hands-on experience with FreeRTOS, Pico-SDK, Modbus, Yocto and hardware debugging.
+
+I also bring professional experience in communication and visual design, which has strengthened my ability to document technical work and communicate with people from different backgrounds.
 
 ### Latest projects
 - VISI Monitoring system (only available in GitLab) (work in progress)
