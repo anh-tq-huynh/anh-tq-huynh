@@ -4,6 +4,7 @@ Professionalism - Trustworthiness - Growth Orientation, they are the key values 
 My name is Anh. I am currently a second-year Information Technology student at Metropolia University of Applied Sciences (UAS) who is diligently striving to learn and develop my career in the IT field. With over three years of experience working in communication as a Marketing Technician, I have acquired substantial experience in communication and possess a deeper understanding of how to articulate technical terminology in a manner comprehensible to all individuals.
 
 ### Latest projects
+- VISI Monitoring system (only available in GitLab) (work in progress)
 - [FreeRTOS Greenhouse Controller](https://github.com/veeveevu/Greenhouse-CO2-Controller)
 - [Garage Door](https://github.com/anh-tq-huynh/Garage_door)
 - [Pill Dispenser](https://github.com/anh-tq-huynh/Pill-Dispenser)
